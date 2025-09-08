@@ -1,0 +1,27 @@
+import React from "react";
+import "./Reset.css";
+import "./App.css";
+
+import Header from "./components/header";
+import Description from "./components/description";
+import Button from "./components/button";
+import Card from "./components/card";
+
+function App() {
+  return (
+    <div className="appContainer">
+      <Header />
+      <Description />
+      <Button>
+        <span>s'inscrire</span>
+      </Button>
+      <div className="lastCardContainer">
+        <h3 className="lastCardText">les dernieres fiches crées</h3>
+      </div>
+      <Card></Card>
+      {/* autres contenus */}
+    </div>
+  );
+}
+
+export default App;

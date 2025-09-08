@@ -1,12 +1,30 @@
 @media (max-width: 600px) {
+  .appContainer {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 29vh;
+  }
+  .header {
+    position: relative;
+  }
+
   .logo {
-    width: 9em;
+    position: absolute;
+    bottom: auto;
+    left: 26%;
+    transform: translateX(-50%);
+    width: 14em;
+    top: 0vh;
   }
 
   .lineBroken {
+    width: 100%;
+    position: absolute;
+    top: 15%;
     border: solid, 1px;
     color: gray;
   }
+
   .title {
     font-size: 3em;
     font-family: "Baloo 2", sans-serif;
@@ -32,7 +50,13 @@
     margin-bottom: 1em;
   }
 
-  .buttonRegister {
+  .btnContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 1em;
+  }
+
+  .btn {
     height: 55px;
     width: 211px;
     border: none;
@@ -40,5 +64,16 @@
     background-color: #4a90e2;
     color: white;
     font-weight: bold;
+  }
+  .lastCardContainer {
+    margin-top: 2em;
+    font-weight: bold;
+    text-align: center;
+  }
+
+  .card {
+    border: solid;
+    width: 197px;
+    height: 260px;
   }
 }
