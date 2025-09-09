@@ -18,7 +18,10 @@ function App() {
       <div className="lastCardContainer">
         <h3 className="lastCardText">les dernieres fiches crées</h3>
       </div>
-      <Card></Card>
+      <div className="cardContainer">
+        <Card></Card>
+        <Card></Card>
+      </div>
       {/* autres contenus */}
     </div>
   );
