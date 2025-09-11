@@ -18,7 +18,6 @@
 
   .lineBroken {
     width: 100%;
-    position: absolute;
     top: 15%;
     border: solid, 1px;
     color: gray;
@@ -81,5 +80,13 @@
     border: solid;
     width: 197px;
     height: 210px;
+  }
+  .linkLastActivities {
+    text-align: center;
+    margin-top: 1em;
+  }
+  .themeTittle {
+    text-align: center;
+    margin-top: 1em;
   }
 }

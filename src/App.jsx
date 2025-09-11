@@ -6,6 +6,7 @@ import Header from "./components/header";
 import Description from "./components/description";
 import Button from "./components/button";
 import Card from "./components/card";
+import ThemeComponent from "./components/themeComponent";
 
 function App() {
   return (
@@ -22,6 +23,14 @@ function App() {
         <Card></Card>
         <Card></Card>
       </div>
+      <div className="linkLastActivities">
+        <a className="linkactivities" href="#">
+          Voir les dernieres fiches crées
+        </a>
+      </div>
+      <h3 className="themeTittle">A l'honneur ce mois-çi</h3>
+      <ThemeComponent />
+
       {/* autres contenus */}
     </div>
   );
