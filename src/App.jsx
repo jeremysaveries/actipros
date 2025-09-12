@@ -1,6 +1,7 @@
 import React from "react";
 import "./Reset.css";
 import "./App.css";
+import "./components/css/theme.css";
 
 import Header from "./components/header";
 import Description from "./components/description";

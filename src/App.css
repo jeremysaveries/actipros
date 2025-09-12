@@ -3,22 +3,15 @@
     display: flex;
     flex-direction: column;
   }
-  .header {
-    position: relative;
-  }
 
   .logo {
-    position: absolute;
-    bottom: auto;
-    left: 26%;
-    transform: translateX(-50%);
-    width: 14em;
-    top: 0vh;
+    width: 236px;
+    height: 136px;
   }
 
   .lineBroken {
     width: 100%;
-    top: 15%;
+
     border: solid, 1px;
     color: gray;
   }

@@ -1,0 +1,46 @@
+@media (max-width: 600px) {
+  .bannerContainer {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between; /* texte à gauche, image à droite */
+    align-items: flex-start;
+    text-align: center;
+    padding: 20px;
+    background-color: #f8c291;
+  }
+  .themeText {
+    display: flex;
+    flex-direction: column; /* les textes l’un en dessous de l’autre */
+    gap: 5px; /* petit espace entre eux */
+  }
+
+  .themeResume {
+    color: #f61a1a;
+    font-family: "Baloo 2", sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+  }
+
+  .themeDescription {
+    color: #f61a1a;
+    font-family: "Baloo 2", sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+  }
+
+  .themeImageContainer {
+    flex-shrink: 0;
+    margin-left: 20px;
+  }
+
+  .imageThemeOfMonth {
+    width: 139px;
+    max-height: 120px;
+    background-color: white;
+    border-radius: 12px;
+  }
+
+  .themelink {
+    text-align: center;
+  }
+}
