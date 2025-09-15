@@ -1,0 +1,28 @@
+@media (max-width: 600px) {
+  .categoriesContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 197px;
+    height: 210px;
+    box-shadow: 5px 5px 10px grey;
+  }
+
+  .categoriesImage {
+    width: 115px;
+    height: 157px;
+  }
+
+  .categoriesTittle {
+    text-align: center;
+  }
+  .categoriesTittle {
+    text-align: center;
+  }
+  .categoriesCardContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  }
+}

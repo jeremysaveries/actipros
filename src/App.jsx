@@ -2,12 +2,14 @@ import React from "react";
 import "./Reset.css";
 import "./App.css";
 import "./components/css/theme.css";
+import "./components/css/categories.css";
 
 import Header from "./components/header";
 import Description from "./components/description";
 import Button from "./components/button";
 import Card from "./components/card";
 import ThemeComponent from "./components/themeComponent";
+import CategoriesCard from "./components/categoriesCard";
 
 function App() {
   return (
@@ -24,14 +26,14 @@ function App() {
         <Card></Card>
         <Card></Card>
       </div>
-      <div className="linkLastActivities">
-        <a className="linkactivities" href="#">
-          Voir les dernieres fiches crées
-        </a>
-      </div>
+
       <h3 className="themeTittle">A l'honneur ce mois-çi</h3>
       <ThemeComponent />
-
+      <h3 className="categoriesTittle">Par thème </h3>
+      <div className="categoriesCardContainer">
+        <CategoriesCard />
+        <CategoriesCard />
+      </div>
       {/* autres contenus */}
     </div>
   );
